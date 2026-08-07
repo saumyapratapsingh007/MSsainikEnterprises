@@ -1,0 +1,100 @@
+--- PAGE 1 ---
+PPRROODDUUCCTT CCAATTAALLOOGG
+MMSS SSAAIINNIIKK MMAASSAALLEE
+PPRROODDUUCCTT YOUR
+SS NNoo.. Product MRP
+IIMMAAGGEESS PRICE
+Haldi Powder
+1 ₹40 ₹32
+(100 gm) Box
+Haldi Powder
+2 ₹40 ₹32
+(100 gm) Pouch
+Haldi Powder
+3 ₹95 ₹76
+(250 gm) Pouch
+Lal Mirch Powder
+4 ₹45 ₹36
+(100 gm) Box
+Lal Mirch Powder
+5 ₹45 ₹36
+(100 gm) Pouch
+Lal Mirch Powder
+6 ₹85 ₹68
+(200 gm) Pouch
+
+--- PAGE 2 ---
+PRODUCT YOUR
+SS NNoo.. Product MRP
+IMAGES PRICE
+Dhania Powder
+7 ₹38 ₹31
+(100 gm) Box
+Dhania Powder
+8 ₹38 ₹31
+(100 gm) Pouch
+Dhania Powder
+9 ₹70 ₹56
+(200 gm) Pouch
+Jeera Powder
+10 ₹58 ₹47
+(100 gm) Box
+Jeera Whole
+11 ₹48 ₹39
+(100 gm) Pouch
+Garam Masala
+12 ₹105 ₹84
+(100 gm) Box
+
+--- PAGE 3 ---
+PPRROODDUUCCTT YOUR
+PPrroodduucctt MMRRPP
+SS NNoo..
+IIMMAAGGEESS PRICE
+Garam Masala
+13 ₹105 ₹84
+(100 gm) Pouch
+Black Salt
+14 ₹12 ₹5
+(100 gm) Pouch
+Phool Makhana
+15 ₹350 ₹280
+(250 gm) Pouch
+Red Chilli Flakes
+16 ₹70 ₹56
+(100gm)
+Black Pepper
+17 ₹125 ₹100
+Whole(100gm)
+18 Black Pepper Powder ₹135 ₹108
+
+--- PAGE 4 ---
+PPRROODDUUCCTT YYOOUURR
+PPrroodduucctt MMRRPP
+SS NNoo..
+IIMMAAGGEESS PPRRIICCEE
+Kitchen King Masala
+19 ₹95 ₹76
+(100 gm)
+Chicken Masala
+20 ₹90 ₹72
+(100 gm)
+Daal Chini Sabut
+21 ₹60 ₹48
+(250 gm)
+Daal chini Powder
+22 ₹65 ₹52
+(100gm)
+Red Chilli sabut
+23 ₹43 ₹35
+(100gm)
+
+--- PAGE 5 ---
+Minimum Order Quantity (MOQ): Minimum order quantity is 500 articles per order.
+Transportation Charges: Prices are exclusive of transportation, freight, loading, unloading, insurance,
+and other logistics charges.
+Price Validity: Prices are subject to change without prior notice based on market conditions and raw
+material costs.
+Payment Terms: Payment terms shall be as mutually agreed between the buyer and the seller.
+Order Cancellation: Confirmed orders cannot be cancelled once production, packaging, or dispatch
+has commenced.
