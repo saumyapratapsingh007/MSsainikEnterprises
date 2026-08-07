@@ -1,13 +1,16 @@
+import { products } from "@/data/products";
+import type { Product } from "@/types";
+
 export interface ProductService {
-  listProducts(): Promise<unknown[]>;
-  getProduct(): Promise<unknown>;
+  listProducts(): Promise<Product[]>;
+  getProduct(slug: string): Promise<Product | undefined>;
 }
 
 export const productService: ProductService = {
   async listProducts() {
-    throw new Error("Product service is not implemented.");
+    return products.filter((product) => product.isActive);
   },
-  async getProduct() {
-    throw new Error("Product service is not implemented.");
+  async getProduct(slug) {
+    return products.find((product) => product.slug === slug);
   },
 };
