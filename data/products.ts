@@ -300,7 +300,50 @@ export const products: Product[] = [
     images: [],
     isActive: true,
   },
+  {
+    id: "sendha-namak-100gm",
+    slug: "sendha-namak-100gm",
+    name: "Sendha Namak",
+    categoryId: "specialty",
+    mrp: 15,
+    price: 10,
+    currency: "INR",
+    weight: "100 gm",
+    packaging: "pouch",
+    images: [],
+    isActive: true,
+  },
+  {
+    id: "black-pepper-powder-50gm",
+    slug: "black-pepper-powder-50gm",
+    name: "Black Pepper Powder",
+    categoryId: "ground-spices",
+    mrp: 75,
+    price: 65,
+    currency: "INR",
+    weight: "50 gm",
+    packaging: "pouch",
+    images: [],
+    isActive: true,
+  },
+  {
+    id: "sendha-namak-200gm",
+    slug: "sendha-namak-200gm",
+    name: "Sendha Namak",
+    categoryId: "specialty",
+    mrp: 30,
+    price: 20,
+    currency: "INR",
+    weight: "200 gm",
+    packaging: "pouch",
+    images: [],
+    isActive: true,
+  },
 ];
+
+products.forEach((product, index) => {
+  product.images = [`/products/catalog-${String(index + 1).padStart(2, "0")}.png`];
+});
 
 export const productCatalogTerms = {
   minimumOrderQuantity: "500 articles per order",
