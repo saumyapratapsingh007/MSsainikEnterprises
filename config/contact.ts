@@ -1,4 +1,5 @@
 export const contactConfig = {
-  email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL ?? "",
-  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "",
+  email: "msfood2026@gmail.com",
+  whatsappNumbers: ["919409272101", "917076166218"],
+  primaryWhatsAppNumber: "919409272101",
 } as const;

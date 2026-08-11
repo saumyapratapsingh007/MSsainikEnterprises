@@ -20,8 +20,8 @@ export function Footer() {
               Premium footer foundation for brand, newsletter, support, and contact content.
             </p>
             <div className="text-sm text-white/60">
-              <p>{contactConfig.email || "Business email placeholder"}</p>
-              <p>{contactConfig.whatsappNumber || "WhatsApp placeholder"}</p>
+              <p><a href={`mailto:${contactConfig.email}`} className="transition hover:text-white">{contactConfig.email}</a></p>
+              <p>WhatsApp: {contactConfig.primaryWhatsAppNumber.replace(/^91/, "+91 ")}</p>
             </div>
           </Stack>
 

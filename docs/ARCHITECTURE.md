@@ -22,6 +22,10 @@ This project uses a feature-first Next.js 15 App Router architecture.
 
 No production UI or feature behavior has been implemented in Phase 1.
 
+## Commerce interaction boundary
+
+`store/cartStore.ts` is the sole client cart state. `services/whatsapp/whatsappOrder.ts` transforms that cart into a Click-to-Chat URL, using recipient configuration from `config/contact.ts`. Product records remain in `data/products.ts`; components access the catalog through `services/productService.ts`.
+
 ## Phase 2 Design System
 
 The global design system is centralized in `config/designTokens.ts` and surfaced through CSS variables in `app/globals.css`.

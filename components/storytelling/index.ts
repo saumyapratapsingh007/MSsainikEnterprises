@@ -8,3 +8,4 @@ export {
   ScrollSection,
   TransitionWrapper,
 } from "./StorytellingPrimitives";
+export { SpiceJourney } from "./SpiceJourney";

@@ -5,3 +5,4 @@ export { MiniCartLayout } from "./MiniCartLayout";
 export { OrderSummaryLayout } from "./OrderSummaryLayout";
 export { CouponPlaceholder, PaymentPlaceholder, ShippingPlaceholder } from "./Placeholders";
 export { PriceBreakdown } from "./PriceBreakdown";
+export { CartPanel } from "./CartPanel";

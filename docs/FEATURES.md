@@ -18,3 +18,11 @@ All feature modules are placeholders in Phase 1. No feature UI or business logic
 - Ecommerce foundations: cart icon, cart badge, mini cart layout, checkout stepper, order summary layout, price breakdown, coupon placeholder, shipping placeholder, and payment placeholder.
 - Feedback foundations: star rating, review card, review form, image upload placeholder, and success animation.
 - Storytelling foundations: scene wrapper, camera section, scroll section, particle container, transition wrapper, floating object, animated background, and reveal section.
+
+## v4 Commerce iteration
+
+- Cart panel with add, quantity controls, removal, and totals.
+- Dynamic WhatsApp ordering from current Zustand cart state.
+- Centralized support email and WhatsApp recipient configuration.
+- Public navigation hides future Recipes and Dealers routes.
+- Branded product-image fallback and scroll-reactive spice journey visual.

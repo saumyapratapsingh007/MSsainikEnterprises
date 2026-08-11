@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Footer } from "@/components/footer";
 import { Navigation } from "@/components/navigation";
 import { ProductCardBase } from "@/components/products";
+import { SpiceJourney } from "@/components/storytelling";
 import { Accordion, Container, SectionWrapper } from "@/components/ui";
 import { getContent } from "@/content";
 import { productService } from "@/services/productService";
@@ -77,6 +78,8 @@ export default async function HomePage() {
           </div>
         </Container>
       </SectionWrapper>
+
+      <SpiceJourney />
 
       <SectionWrapper id="products" className="bg-[var(--color-off-white)]">
         <Container>

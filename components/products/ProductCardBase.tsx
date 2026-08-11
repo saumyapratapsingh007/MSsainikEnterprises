@@ -1,14 +1,18 @@
+"use client";
 import type { Product } from "@/types";
+import { ShoppingBag } from "lucide-react";
 import { Card } from "@/components/ui";
 import { cn } from "@/utils/helpers";
 import { FutureCompareButton, FutureWishlistButton } from "./ProductActions";
 import { Price } from "./Price";
 import { ProductBadge } from "./ProductBadge";
+import { useCartStore } from "@/store/cartStore";
 
 export function ProductCardBase({ product, className }: { product: Product; className?: string }) {
+  const addItem = useCartStore((state) => state.addItem);
   return (
     <Card className={cn("group overflow-hidden p-4 transition duration-500 hover:-translate-y-1 hover:shadow-[var(--shadow-lifted)]", className)}>
-      <div className="aspect-[4/5] rounded-md bg-[linear-gradient(135deg,var(--color-cream),var(--color-beige))]" />
+      <div className="relative grid aspect-[4/5] place-items-center overflow-hidden rounded-md bg-[radial-gradient(circle_at_50%_35%,var(--color-turmeric),transparent_20%),linear-gradient(135deg,var(--color-cream),var(--color-beige))]"><span className="font-serif text-4xl text-[var(--color-chilli)]">MS</span><span className="absolute bottom-4 text-[10px] font-semibold uppercase tracking-[0.16em] text-[var(--color-pepper)]">Product image coming soon</span></div>
       <div className="mt-4 flex items-start justify-between gap-3">
         <div>
           <ProductBadge label={product.packaging} variant="chip" />
@@ -21,6 +25,7 @@ export function ProductCardBase({ product, className }: { product: Product; clas
           <FutureCompareButton />
         </div>
       </div>
+      <button onClick={() => addItem({ productId: product.id, quantity: 1, unitPrice: product.price })} className="mt-5 flex h-10 w-full items-center justify-center gap-2 rounded-full bg-[var(--color-pepper)] text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-[var(--color-chilli)]"><ShoppingBag className="size-4" />Add to cart</button>
     </Card>
   );
 }

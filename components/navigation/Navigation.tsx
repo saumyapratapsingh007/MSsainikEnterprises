@@ -1,9 +1,10 @@
 "use client";
 
-import { Menu, MessageCircle, Search, ShoppingBag, User, X } from "lucide-react";
+import { Menu, MessageCircle, Search, User, X } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { Button, Container, IconButton } from "@/components/ui";
+import { CartPanel } from "@/components/ecommerce";
 import { brandConfig, navigationConfig } from "@/config";
 import { cn } from "@/utils/helpers";
 
@@ -42,7 +43,7 @@ export function Navigation({ mode = "solid", isScrolled = false }: NavigationPro
 
         <div className="hidden items-center gap-2 md:flex">
           <IconButton label="Search" icon={<Search className="size-4" aria-hidden />} />
-          <IconButton label="Cart" icon={<ShoppingBag className="size-4" aria-hidden />} />
+          <CartPanel />
           <IconButton label="WhatsApp" icon={<MessageCircle className="size-4" aria-hidden />} />
           <IconButton label="Account" icon={<User className="size-4" aria-hidden />} />
         </div>

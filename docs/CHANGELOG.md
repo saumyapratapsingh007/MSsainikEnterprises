@@ -13,3 +13,9 @@
 - Added reusable UI, form, motion, navigation, footer, image, product, ecommerce, feedback, and storytelling foundations.
 - Extracted the attached product catalog PDF and populated centralized product source data.
 - Added Restore Point v2.0.
+
+## 0.4.0
+
+- Added cart interactions and WhatsApp order handoff.
+- Added centralized support/WhatsApp configuration and public navigation cleanup.
+- Added product fallback visuals and scroll-reactive spice journey.
