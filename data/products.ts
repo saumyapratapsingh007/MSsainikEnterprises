@@ -341,8 +341,33 @@ export const products: Product[] = [
   },
 ];
 
+const suppliedProductImages: Record<string, string> = {
+  "haldi-powder-100gm-box": "/products/real/haldi-powder-box.png",
+  "haldi-powder-100gm-pouch": "/products/real/haldi-powder-100gm.png",
+  "haldi-powder-250gm-pouch": "/products/real/haldi-powder-250gm.png",
+  "lal-mirch-powder-100gm-box": "/products/real/lal-mirch-powder.png",
+  "lal-mirch-powder-100gm-pouch": "/products/real/lal-mirch-powder.png",
+  "lal-mirch-powder-200gm-pouch": "/products/real/lal-mirch-powder.png",
+  "dhania-powder-100gm-box": "/products/real/dhania-powder-box.png",
+  "dhania-powder-100gm-pouch": "/products/real/dhania-powder.png",
+  "dhania-powder-200gm-pouch": "/products/real/dhania-powder.png",
+  "jeera-powder-100gm-box": "/products/real/jeera-powder-box.png",
+  "jeera-whole-100gm-pouch": "/products/real/jeera-whole.png",
+  "garam-masala-100gm-box": "/products/real/garam-masala-box.png",
+  "black-salt-100gm-pouch": "/products/real/black-salt.png",
+  "phool-makhana-250gm-pouch": "/products/real/phool-makhana.png",
+  "red-chilli-flakes-100gm": "/products/real/red-chilli-flakes.png",
+  "black-pepper-whole-100gm": "/products/real/black-pepper-whole.png",
+  "black-pepper-powder": "/products/real/black-pepper-powder.png",
+  "black-pepper-powder-50gm": "/products/real/black-pepper-powder.png",
+  "kitchen-king-masala-100gm": "/products/real/kitchen-king.png",
+  "chicken-masala-100gm": "/products/real/chicken-masala.png",
+  "daal-chini-powder-100gm": "/products/real/daal-chini-powder.png",
+  "red-chilli-sabut-100gm": "/products/real/red-chilli-sabut.png",
+};
+
 products.forEach((product, index) => {
-  product.images = [`/products/catalog-${String(index + 1).padStart(2, "0")}.png`];
+  product.images = [suppliedProductImages[product.id] ?? `/products/catalog-${String(index + 1).padStart(2, "0")}.png`];
 });
 
 export const productCatalogTerms = {
