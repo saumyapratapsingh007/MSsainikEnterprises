@@ -1,0 +1,14 @@
+"use client";
+import { Canvas, useFrame } from '@react-three/fiber';
+import { Html } from '@react-three/drei';
+import { Component, type ReactNode, useRef } from 'react';
+import { useReducedMotion } from 'framer-motion';
+import type { Group } from 'three';
+import Image from 'next/image';
+function Scene({ reduced }: { reduced: boolean }) {
+ const stream=useRef<Group>(null);const farmer=useRef<Group>(null);
+ useFrame(({clock,pointer})=>{if(reduced)return;if(farmer.current)farmer.current.rotation.z=Math.sin(clock.elapsedTime)*.06;if(stream.current){stream.current.rotation.y=pointer.x*.15;stream.current.children.forEach((child,i)=>{child.position.y=2.7-((clock.elapsedTime*.65+i*.17)%5.2);child.rotation.z=clock.elapsedTime+i;});}});
+ return <><ambientLight intensity={1.5}/><directionalLight position={[4,6,4]} intensity={3}/><group ref={farmer} position={[-1.4,2.3,0]}><mesh><capsuleGeometry args={[.22,.65,4,8]}/><meshStandardMaterial color="#20523b"/></mesh><mesh position={[0,.65,0]}><sphereGeometry args={[.23]}/><meshStandardMaterial color="#bc865b"/></mesh><mesh position={[0,.85,0]}><cylinderGeometry args={[.4,.4,.07]}/><meshStandardMaterial color="#cba348"/></mesh><mesh position={[.45,.2,0]} rotation={[0,0,-.8]}><cylinderGeometry args={[.13,.13,.8]}/><meshStandardMaterial color="#bc865b"/></mesh><mesh position={[.8,.1,0]} rotation={[0,0,-.7]}><cylinderGeometry args={[.35,.2,.4]}/><meshStandardMaterial color="#b88a31"/></mesh></group>{[1.5,0,-1.4].map((y,i)=><group key={y} position={[0,y,0]}><mesh><cylinderGeometry args={[.85,.22,.7,40,1,true]}/><meshStandardMaterial color="#c5a04a" wireframe transparent opacity={.6}/></mesh><Html position={[1,0,0]}><span style={{color:'#20523b',fontSize:12}}>{['01 · Sorting','02 · Grinding','03 · Packing'][i]}</span></Html></group>)}<group ref={stream}>{Array.from({length:65},(_,i)=><mesh key={i} position={[Math.sin(i*8)*.45,2.7-i*.08,Math.cos(i*3)*.35]} scale={[.06,.1,.06]}><icosahedronGeometry args={[1,0]}/><meshStandardMaterial color={['#a43d20','#c49a28','#496c35'][i%3]}/></mesh>)}</group><Html position={[-.55,-2.5,0]}><Image src="/products/real/haldi-powder-box.png" alt="MS Sainik Masale finished pack" width={95} height={120} style={{objectFit:'contain'}}/></Html></>;
+}
+class Boundary extends Component<{children:ReactNode},{failed:boolean}>{state={failed:false};static getDerivedStateFromError(){return {failed:true};}render(){return this.state.failed?<p>Farm → Sorting → Grinding → Packing → Your kitchen</p>:this.props.children;}}
+export default function JourneyScene(){const reduced=useReducedMotion();return <div style={{height:620,maxWidth:900,margin:'auto'}}><Boundary><Canvas dpr={[1,1.5]} camera={{position:[0,0,9],fov:48}} fallback={<p>Farm → Sorting → Grinding → Packing → Your kitchen</p>}><Scene reduced={!!reduced}/></Canvas></Boundary></div>;}
